@@ -3,7 +3,7 @@
 intar is a hands-on DevOps training platform built around real scenarios.
 It is built by [Stefan Ruzitschka](https://icepuma.dev).
 
-I would love to partner with companies that can donate bare metal servers to help run the scenario VMs that power the training experience. If that sounds interesting, please reach out at [marketing@intar.dev](mailto:marketing@intar.dev).
+I would love to partner with companies that can donate bare metal servers to help run the scenario VMs that power the training experience. If that sounds interesting, please reach out at [hello@intar.dev](mailto:hello@intar.dev).
 
 > Most of the code is currently created using [Codex](https://openai.com/codex/) with [GPT-5.6 Sol](https://openai.com/index/previewing-gpt-5-6-sol/) and [Claude Code](https://claude.com/claude-code) with [Claude Fable 5](https://www.anthropic.com/news/claude-fable-5-mythos-5), but it is deeply tested by humans.
 
