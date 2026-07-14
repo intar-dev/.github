@@ -7,11 +7,7 @@ I would love to partner with companies that can donate bare metal servers to hel
 
 > Most of the code is currently created using Codex and GPT-5.4 with xhigh reasoning, but it is deeply tested by humans.
 
-You can find our public repositories below.
-
-- [`intar-cli`](https://github.com/intar-dev/intar-cli) is the local CLI for running DevOps lab scenarios in VMs, evaluating probes, and following progress in a TUI.
-- [`kino`](https://github.com/intar-dev/kino) is the probe service used to check ephemeral scenario VMs during training runs.
-- [`stargate`](https://github.com/intar-dev/stargate) is the gateway layer for browser and SSH terminal access into training environments.
+All development happens in a single mono-repo: [`intar-dev`](https://github.com/intar-dev/intar-dev). It contains the Rust workspace for the agent, kino (the probe service for checking scenario VMs), stargate (the gateway layer for browser and SSH terminal access), and shared contracts, as well as the Cloudflare-hosted web/control plane.
 
 ## Sponsors
 <a href="https://www.hetzner.com/?mtm_campaign=intar-dev&mtm_medium=referral&mtm_content=sponsoring_link">
