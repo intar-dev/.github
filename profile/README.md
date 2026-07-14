@@ -11,5 +11,5 @@ All development happens in a single mono-repo: [`intar-dev`](https://github.com/
 
 ## Sponsors
 <p>
-  <a href="https://www.hetzner.com/?mtm_campaign=intar-dev&mtm_medium=referral&mtm_content=sponsoring_link"><img width="250" alt="hetzner-logo" src="https://github.com/user-attachments/assets/57cf6234-81ca-4493-888b-7a381c843cc2" /></a>&nbsp;&nbsp;&nbsp;<a href="https://namespace.so"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/namespace-logo-dark.png" /><img width="250" alt="namespace-logo" src="./assets/namespace-logo-light.png" /></picture></a>
+  <a href="https://www.hetzner.com/?mtm_campaign=intar-dev&mtm_medium=referral&mtm_content=sponsoring_link"><img height="60" alt="hetzner-logo" src="https://github.com/user-attachments/assets/57cf6234-81ca-4493-888b-7a381c843cc2" /></a>&nbsp;&nbsp;&nbsp;<a href="https://namespace.so"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/namespace-logo-dark.png" /><img height="60" alt="namespace-logo" src="./assets/namespace-logo-light.png" /></picture></a>
 </p>
