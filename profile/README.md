@@ -10,20 +10,6 @@ I would love to partner with companies that can donate bare metal servers to hel
 All development happens in a single mono-repo: [`intar-dev`](https://github.com/intar-dev/intar-dev). It contains the Rust workspace for the agent, kino (the probe service for checking scenario VMs), stargate (the gateway layer for browser and SSH terminal access), and shared contracts, as well as the Cloudflare-hosted web/control plane.
 
 ## Sponsors
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://www.hetzner.com/?mtm_campaign=intar-dev&mtm_medium=referral&mtm_content=sponsoring_link">
-        <img width="250" alt="hetzner-logo" src="https://github.com/user-attachments/assets/57cf6234-81ca-4493-888b-7a381c843cc2" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://namespace.so">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/namespace-logo-dark.png" />
-          <img width="250" alt="namespace-logo" src="./assets/namespace-logo-light.png" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://www.hetzner.com/?mtm_campaign=intar-dev&mtm_medium=referral&mtm_content=sponsoring_link"><img width="250" alt="hetzner-logo" src="https://github.com/user-attachments/assets/57cf6234-81ca-4493-888b-7a381c843cc2" /></a>&nbsp;&nbsp;&nbsp;<a href="https://namespace.so"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/namespace-logo-dark.png" /><img width="250" alt="namespace-logo" src="./assets/namespace-logo-light.png" /></picture></a>
+</p>
