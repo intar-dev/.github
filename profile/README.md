@@ -5,7 +5,7 @@ It is built by [Stefan Ruzitschka](https://icepuma.dev).
 
 I would love to partner with companies that can donate bare metal servers to help run the scenario VMs that power the training experience. If that sounds interesting, please reach out at [marketing@intar.dev](mailto:marketing@intar.dev).
 
-> Most of the code is currently created using Codex and GPT-5.4 with xhigh reasoning, but it is deeply tested by humans.
+> Most of the code is currently created using Sol and Fable, but it is deeply tested by humans.
 
 All development happens in a single mono-repo: [`intar-dev`](https://github.com/intar-dev/intar-dev). It contains the Rust workspace for the agent, kino (the probe service for checking scenario VMs), stargate (the gateway layer for browser and SSH terminal access), and shared contracts, as well as the Cloudflare-hosted web/control plane.
 
